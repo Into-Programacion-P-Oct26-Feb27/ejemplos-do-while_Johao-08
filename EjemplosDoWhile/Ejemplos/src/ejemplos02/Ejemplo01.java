@@ -30,12 +30,13 @@ public class Ejemplo01 {
 
         do {
             
-            informe = String.format ("%s%d\n",informe, contador);
+            //informe = String.format ("%s%d\n",informe, contador);
+            //informe = String.format ("%d\n", contador);
+            
             suma = suma + contador;
             contador = contador + 1;
             
-            
-
+ 
         } while (contador <= 10);
 
         informe = String.format("%sLa suma es: %d\n", informe, suma);
@@ -43,3 +44,12 @@ public class Ejemplo01 {
     }
 
 }
+
+/*
+1) informe: Se presentando la variable que tenia informe en cada vuelta esto 
+guardando cada vuelta en la variable informe
+
+2) informe: Se sobre escribe la variable ante el valor que tenia anteriormente
+hasta llegar al valor de 10 y solo presenta el valor 10
+
+*/

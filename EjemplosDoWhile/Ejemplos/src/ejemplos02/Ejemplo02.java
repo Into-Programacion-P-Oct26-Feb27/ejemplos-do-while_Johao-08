@@ -40,7 +40,10 @@ public class Ejemplo02 {
                      salida.equals("y")) { // f
                 bandera = false;
             }
-            
+             /* Puse condicionales Or para poner las opciones de "yes","y","s"
+             o"si". De esta manera cuadno se ponga una de estas opciones va a ser
+             True y va a entrar al ciclo
+            */
 
         } while (bandera); // (bandera==true)
 

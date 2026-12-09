@@ -9,6 +9,7 @@ package ejemplos01;
  */
 public class Ejemplo05 {
 
+    
     public static void main(String[] args) {
         // 2. numero, i[0, n]
         int numero;
@@ -33,3 +34,7 @@ public class Ejemplo05 {
         System.out.printf("%d\n", resultado);
     }
 }
+/*
+Calcula la potencia de un numero mediante multiplicaciones sucesivas 
+con el do-while
+*/
